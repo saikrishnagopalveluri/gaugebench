@@ -1,0 +1,153 @@
+set-0002 10.0 x 
+ala-0003 no OK 
+com-0004 right OK 
+rea-0005 100.0 OK 
+zon-0006 green OK 
+set-0007 -1.2 x 
+ala-0008 no OK 
+com-0009 left OK 
+rea-0010 4.4 OK 
+zon-0011 green OK 
+set-0012 -1.1 OK 
+ala-0013 no OK 
+com-0014 right OK 
+rea-0015 20.0 OK 
+zon-0016 green OK 
+set-0017 55.0 x 
+ala-0018 no OK 
+com-0019 right OK 
+rea-0020 7.9 x 
+zon-0021 red OK 
+set-0022 1.9 x 
+ala-0023 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+com-0024 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+rea-0025 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+zon-0026 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+set-0027 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+ala-0028 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+com-0029 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+rea-0030 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+zon-0031 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+set-0032 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+ala-0033 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+com-0034 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+rea-0035 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+zon-0036 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+set-0037 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+ala-0038 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+com-0039 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+rea-0040 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+zon-0041 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+set-0042 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+ala-0043 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+com-0044 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+rea-0045 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+zon-0046 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+set-0047 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+ala-0048 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+com-0049 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+rea-0050 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+zon-0051 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+set-0052 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+ala-0053 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+com-0054 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr
+rea-0055 None x HTTP 429: {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your curr

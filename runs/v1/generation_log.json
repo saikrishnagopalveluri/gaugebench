@@ -1,0 +1,20 @@
+{
+  "seed": 2026,
+  "requested": 150,
+  "accepted": 150,
+  "attempts": 150,
+  "rejected": {},
+  "seconds": 74.6,
+  "by_family": {
+    "read_value": 30,
+    "zone_status": 30,
+    "setpoint_delta": 30,
+    "alarm_threshold": 30,
+    "compare_pair": 30
+  },
+  "by_level": {
+    "clean": 50,
+    "field": 50,
+    "harsh": 50
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "n_tasks": 150,
+  "models": {
+    "gemini-3.5-flash-lite": {
+      "answered": 150,
+      "overall": {
+        "acc": 0.7666666666666667,
+        "ci95": [
+          0.6928407309593593,
+          0.8271746614962575
+        ]
+      },
+      "family": {
+        "read_value": {
+          "acc": 0.7,
+          "n": 30
+        },
+        "zone_status": {
+          "acc": 0.9666666666666667,
+          "n": 30
+        },
+        "setpoint_delta": {
+          "acc": 0.3,
+          "n": 30
+        },
+        "alarm_threshold": {
+          "acc": 1.0,
+          "n": 30
+        },
+        "compare_pair": {
+          "acc": 0.8666666666666667,
+          "n": 30
+        }
+      },
+      "level": {
+        "clean": {
+          "acc": 0.76,
+          "n": 50
+        },
+        "field": {
+          "acc": 0.76,
+          "n": 50
+        },
+        "harsh": {
+          "acc": 0.78,
+          "n": 50
+        }
+      },
+      "numeric_error_minor_ticks": {
+        "median_abs": 0.7499999999999973,
+        "within_1_tick": 0.6666666666666666,
+        "off_by_5plus_ticks": 0.05,
+        "mean_signed": -0.17166666666666683
+      },
+      "unparsed": 0,
+      "median_latency_s": 2.64
+    },
+    "gemini-3.5-flash": {
+      "answered": 23,
+      "overall": {
+        "acc": 0.782608695652174,
+        "ci95": [
+          0.5809611981726509,
+          0.9033616439828095
+        ]
+      },
+      "family": {
+        "read_value": {
+          "acc": 0.8,
+          "n": 5
+        },
+        "zone_status": {
+          "acc": 1.0,
+          "n": 5
+        },
+        "setpoint_delta": {
+          "acc": 0.2,
+          "n": 5
+        },
+        "alarm_threshold": {
+          "acc": 1.0,
+          "n": 4
+        },
+        "compare_pair": {
+          "acc": 1.0,
+          "n": 4
+        }
+      },
+      "level": {
+        "clean": {
+          "acc": 0.8,
+          "n": 10
+        },
+        "field": {
+          "acc": 0.625,
+          "n": 8
+        },
+        "harsh": {
+          "acc": 1.0,
+          "n": 5
+        }
+      },
+      "numeric_error_minor_ticks": {
+        "median_abs": 1.0000000000000009,
+        "within_1_tick": 0.5,
+        "off_by_5plus_ticks": 0.0,
+        "mean_signed": -0.8499999999999999
+      },
+      "unparsed": 0,
+      "median_latency_s": 7.84
+    },
+    "gemma-4-31b-it": {
+      "answered": 24,
+      "overall": {
+        "acc": 0.8333333333333334,
+        "ci95": [
+          0.6414652961213058,
+          0.9332143199927109
+        ]
+      },
+      "family": {
+        "read_value": {
+          "acc": 0.8571428571428571,
+          "n": 7
+        },
+        "zone_status": {
+          "acc": 1.0,
+          "n": 5
+        },
+        "setpoint_delta": {
+          "acc": 0.0,
+          "n": 3
+        },
+        "alarm_threshold": {
+          "acc": 1.0,
+          "n": 5
+        },
+        "compare_pair": {
+          "acc": 1.0,
+          "n": 4
+        }
+      },
+      "level": {
+        "clean": {
+          "acc": 0.8333333333333334,
+          "n": 12
+        },
+        "field": {
+          "acc": 0.6,
+          "n": 5
+        },
+        "harsh": {
+          "acc": 1.0,
+          "n": 7
+        }
+      },
+      "numeric_error_minor_ticks": {
+        "median_abs": 0.4999999999999982,
+        "within_1_tick": 0.7,
+        "off_by_5plus_ticks": 0.1,
+        "mean_signed": -1.0650000000000006
+      },
+      "unparsed": 0,
+      "median_latency_s": 45.2
+    }
+  },
+  "all_models_failed": [
+    "rea-0020",
+    "set-0002",
+    "set-0017",
+    "set-0022"
+  ],
+  "all_models_correct": 13
+}

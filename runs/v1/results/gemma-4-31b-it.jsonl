@@ -1,0 +1,35 @@
+{"id": "rea-0000", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 50}\n```", "pred": 50.0, "correct": true, "latency_s": 64.49, "tokens": 515}
+{"id": "zon-0001", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"green\"}\n```", "pred": "green", "correct": true, "latency_s": 84.74, "tokens": 544}
+{"id": "set-0002", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 10}\n```", "pred": 10.0, "correct": false, "latency_s": 38.39, "tokens": 1115}
+{"id": "ala-0003", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"no\"}\n```", "pred": "no", "correct": true, "latency_s": 28.26, "tokens": 471}
+{"id": "com-0004", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"right\"}\n```", "pred": "right", "correct": true, "latency_s": 76.98, "tokens": 1736}
+{"id": "rea-0005", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 100}\n```", "pred": 100.0, "correct": true, "latency_s": 34.89, "tokens": 682}
+{"id": "zon-0006", "model": "gemma-4-31b-it", "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"}
+{"id": "set-0007", "model": "gemma-4-31b-it", "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"}
+{"id": "ala-0008", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"no\"}\n```", "pred": "no", "correct": true, "latency_s": 30.26, "tokens": 454}
+{"id": "com-0009", "model": "gemma-4-31b-it", "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"}
+{"id": "rea-0010", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 4.6}\n```", "pred": 4.6, "correct": true, "latency_s": 65.87, "tokens": 971}
+{"id": "zon-0011", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"green\"}\n```", "pred": "green", "correct": true, "latency_s": 35.43, "tokens": 539}
+{"id": "set-0012", "model": "gemma-4-31b-it", "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"}
+{"id": "ala-0013", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"no\"}\n```", "pred": "no", "correct": true, "latency_s": 23.89, "tokens": 465}
+{"id": "com-0014", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"right\"}\n```", "pred": "right", "correct": true, "latency_s": 56.02, "tokens": 801}
+{"id": "rea-0015", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 20}\n```", "pred": 20.0, "correct": true, "latency_s": 38.06, "tokens": 685}
+{"id": "zon-0016", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"green\"}\n```", "pred": "green", "correct": true, "latency_s": 31.4, "tokens": 544}
+{"id": "set-0017", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 48}\n```", "pred": 48.0, "correct": false, "latency_s": 63.82, "tokens": 1603}
+{"id": "ala-0018", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"no\"}\n```", "pred": "no", "correct": true, "latency_s": 65.43, "tokens": 918}
+{"id": "com-0019", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"right\"}\n```", "pred": "right", "correct": true, "latency_s": 68.45, "tokens": 941}
+{"id": "rea-0020", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 8}\n```", "pred": 8.0, "correct": false, "latency_s": 82.1, "tokens": 675}
+{"id": "zon-0021", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"red\"}\n```", "pred": "red", "correct": true, "latency_s": 36.37, "tokens": 517}
+{"id": "set-0022", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 1.8}\n```", "pred": 1.8, "correct": false, "latency_s": 47.34, "tokens": 733}
+{"id": "ala-0023", "model": "gemma-4-31b-it", "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"}
+{"id": "com-0024", "model": "gemma-4-31b-it", "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"}
+{"id": "rea-0025", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 4.6}\n```", "pred": 4.6, "correct": true, "latency_s": 80.03, "tokens": 1031}
+{"id": "zon-0026", "model": "gemma-4-31b-it", "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"}
+{"id": "set-0027", "model": "gemma-4-31b-it", "error": "HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"}
+{"id": "ala-0028", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"yes\"}\n```", "pred": "yes", "correct": true, "latency_s": 28.4, "tokens": 487}
+{"id": "com-0029", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"right\"}\n```", "pred": "right", "correct": true, "latency_s": 43.86, "tokens": 983}
+{"id": "rea-0030", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 8.8}\n```", "pred": 8.8, "correct": true, "latency_s": 13.48, "tokens": 678}
+{"id": "zon-0031", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"amber\"}\n```", "pred": "amber", "correct": true, "latency_s": 45.2, "tokens": 563}
+{"id": "set-0032", "model": "gemma-4-31b-it", "raw": "", "pred": null, "correct": false, "latency_s": 68.6, "tokens": 2388}
+{"id": "ala-0033", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"no\"}\n```", "pred": "no", "correct": true, "latency_s": 27.84, "tokens": 452}
+{"id": "com-0034", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"right\"}\n```", "pred": "right", "correct": true, "latency_s": 63.69, "tokens": 1369}
