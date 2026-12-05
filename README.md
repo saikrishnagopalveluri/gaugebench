@@ -124,6 +124,9 @@ gaugebench/checker.py   independent pixel checker and answer recomputation
 gaugebench/generate.py  seeded generation with validation and a rejection log
 gaugebench/evaluate.py  model calls, answer parsing, scoring
 gaugebench/report.py    accuracy tables, Wilson intervals, charts, failure gallery
+scripts/visualize_check.py  draws the checker's measured needle over task images
+TECHNICAL.md            design decisions, assumptions, models and tools declared
+Dockerfile              tests + fresh generation in a clean container
 tests/                  pipeline and mutation tests
 runs/v1/                sample task set, model outputs and report
 ```

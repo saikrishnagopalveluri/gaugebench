@@ -33,3 +33,5 @@
 {"id": "set-0032", "model": "gemma-4-31b-it", "raw": "", "pred": null, "correct": false, "latency_s": 68.6, "tokens": 2388}
 {"id": "ala-0033", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"no\"}\n```", "pred": "no", "correct": true, "latency_s": 27.84, "tokens": 452}
 {"id": "com-0034", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"right\"}\n```", "pred": "right", "correct": true, "latency_s": 63.69, "tokens": 1369}
+{"id": "rea-0035", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": 12.8}\n```", "pred": 12.8, "correct": true, "latency_s": 56.73, "tokens": 1412}
+{"id": "zon-0036", "model": "gemma-4-31b-it", "raw": "```json\n{\"answer\": \"red\"}\n```", "pred": "red", "correct": true, "latency_s": 66.24, "tokens": 546}
