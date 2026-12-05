@@ -1,0 +1,91 @@
+zon-0006 green OK 
+set-0007 -0.9 OK 
+com-0009 left OK 
+set-0012 -1.1 OK 
+ala-0023 yes OK 
+com-0024 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+zon-0026 green OK 
+set-0027 -80.0 OK 
+set-0037 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+set-0042 2.6 x 
+zon-0046 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+set-0047 None x 
+ala-0048 yes OK 
+set-0052 -120.0 x 
+ala-0053 no OK 
+set-0057 100.0 x 
+ala-0058 yes OK 
+set-0062 4.5 x 
+set-0067 -46.0 x 
+ala-0068 yes OK 
+rea-0070 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+zon-0071 green OK 
+ala-0073 yes OK 
+com-0074 left OK 
+zon-0076 green OK 
+ala-0078 yes OK 
+rea-0095 0.2 OK 
+rea-0110 7.0 x 
+zon-0116 green OK 
+com-0119 right OK 
+rea-0120 44.0 OK 
+ala-0123 no OK 
+com-0124 None x 
+rea-0125 500.0 OK 
+zon-0126 green OK 
+set-0127 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+ala-0128 no OK 
+com-0129 right OK 
+rea-0130 1.2 OK 
+zon-0131 red OK 
+set-0132 -3.8 x 
+ala-0133 no OK 
+com-0134 left OK 
+rea-0135 55.0 OK 
+zon-0136 green OK 
+set-0137 30.0 x 
+ala-0138 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+com-0139 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+rea-0140 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+zon-0141 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+set-0142 28.0 OK 
+ala-0143 yes OK 
+com-0144 left OK 
+rea-0145 1.6 x 
+zon-0146 green OK 
+set-0147 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+ala-0148 None x HTTP 503: {
+  "error": {
+    "code": 503,
+    "message": "This model is currentl
+com-0149 left OK 

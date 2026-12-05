@@ -87,7 +87,10 @@ answer parsing and tolerance edges. **31 tests, all passing** (`python -m pytest
 Full table, charts and failure gallery: `runs/v1/report/`. Models were called
 through the Gemini API at temperature 0 with one image and the question.
 
-See `runs/v1/report/findings.md` for the current numbers. Main observations:
+See `runs/v1/report/findings.md` for the current numbers. gemini-3.5-flash-lite and
+gemma-4-31b-it answered all 150 tasks. gemini-3.5-flash is a **partial run** (23 of 150):
+the free API tier allows 20 Flash requests a day, so its score has a wide CI and is not
+directly comparable. Main observations:
 
 * **Reading the dial is not the hard part; using it is.** gemini-3.5-flash-lite
   reads the value correctly 70% of the time but gets `setpoint_delta` right only

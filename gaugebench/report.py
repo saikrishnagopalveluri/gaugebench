@@ -145,14 +145,18 @@ def main():
 
     # findings table
     lines = ["# GaugeBench v1 results", "", f"Tasks: {len(tasks)} (5 families x 3 capture levels, 10 each)", "",
-             "| Model | Overall | 95% CI | " + " | ".join(FAM_LABEL[f] for f in fams) + " | clean | field | harsh |",
-             "|---|---|---|" + "---|" * (len(fams) + 3)]
+             "| Model | Answered | Overall | 95% CI | " + " | ".join(FAM_LABEL[f] for f in fams) + " | clean | field | harsh |",
+             "|---|---|---|---|" + "---|" * (len(fams) + 3)]
     for m in models:
         s = summary["models"][m]
         lo, hi = s["overall"]["ci95"]
         cells = [f"{s['family'].get(f, {}).get('acc', 0) * 100:.0f}%" for f in fams]
         cells += [f"{s['level'].get(l, {}).get('acc', 0) * 100:.0f}%" for l in LEVELS]
-        lines.append(f"| {m} | {s['overall']['acc'] * 100:.1f}% | {lo * 100:.0f}-{hi * 100:.0f}% | " + " | ".join(cells) + " |")
+        lines.append(f"| {m}{' (partial)' if s['answered'] < len(tasks) else ''} | {s['answered']}/{len(tasks)} | {s['overall']['acc'] * 100:.1f}% | {lo * 100:.0f}-{hi * 100:.0f}% | " + " | ".join(cells) + " |")
+    part = [m for m in models if summary["models"][m]["answered"] < len(tasks)]
+    if part:
+        lines += ["", "Partial runs (" + ", ".join(part) + ") stopped at the API free-tier daily request cap. "
+                  "Their scores cover only the tasks answered, so compare them with care: the wide CI shows the uncertainty."]
     lines += ["", f"Tasks every model got wrong: {len(all_fail)}; tasks every model got right: "
                   f"{summary['all_models_correct']} of {len(common)}."]
     (out / "findings.md").write_text("\n".join(lines), encoding="utf-8")

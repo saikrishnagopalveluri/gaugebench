@@ -110,58 +110,58 @@
       "median_latency_s": 7.84
     },
     "gemma-4-31b-it": {
-      "answered": 24,
+      "answered": 150,
       "overall": {
-        "acc": 0.8333333333333334,
+        "acc": 0.76,
         "ci95": [
-          0.6414652961213058,
-          0.9332143199927109
+          0.6857071477257107,
+          0.8213078599185155
         ]
       },
       "family": {
         "read_value": {
-          "acc": 0.8571428571428571,
-          "n": 7
+          "acc": 0.6333333333333333,
+          "n": 30
         },
         "zone_status": {
           "acc": 1.0,
-          "n": 5
+          "n": 30
         },
         "setpoint_delta": {
-          "acc": 0.0,
-          "n": 3
+          "acc": 0.2,
+          "n": 30
         },
         "alarm_threshold": {
           "acc": 1.0,
-          "n": 5
+          "n": 30
         },
         "compare_pair": {
-          "acc": 1.0,
-          "n": 4
+          "acc": 0.9666666666666667,
+          "n": 30
         }
       },
       "level": {
         "clean": {
-          "acc": 0.8333333333333334,
-          "n": 12
+          "acc": 0.74,
+          "n": 50
         },
         "field": {
-          "acc": 0.6,
-          "n": 5
+          "acc": 0.72,
+          "n": 50
         },
         "harsh": {
-          "acc": 1.0,
-          "n": 7
+          "acc": 0.82,
+          "n": 50
         }
       },
       "numeric_error_minor_ticks": {
-        "median_abs": 0.4999999999999982,
-        "within_1_tick": 0.7,
-        "off_by_5plus_ticks": 0.1,
-        "mean_signed": -1.0650000000000006
+        "median_abs": 0.75,
+        "within_1_tick": 0.5714285714285714,
+        "off_by_5plus_ticks": 0.017857142857142856,
+        "mean_signed": -0.29464285714285726
       },
-      "unparsed": 0,
-      "median_latency_s": 45.2
+      "unparsed": 5,
+      "median_latency_s": 45.49
     }
   },
   "all_models_failed": [
@@ -170,5 +170,5 @@
     "set-0017",
     "set-0022"
   ],
-  "all_models_correct": 13
+  "all_models_correct": 15
 }
